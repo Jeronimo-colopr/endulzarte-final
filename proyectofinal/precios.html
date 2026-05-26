@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú - Endulzarte</title>
+    <link rel="stylesheet" href="config.css">
+    <link rel="stylesheet" href="normalize.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Menú</h1>
+    <nav class="navegacion">
+    <a href="index.html" class="enlace_nav">Inicio</a>
+    <a href="menu.html" class="enlace_nav">Menú</a>
+    <a href="precios.html" class="enlace_nav">Precios</a>
+    <a href="nosotros.html" class="enlace_nav">Nosotros</a>
+    <a href="contacto.html" class="enlace_nav">Contacto</a>
+    </nav>
+</header>
+
+<section id="precios">
+    <h2>Menú y Precios</h2>
+
+    <button onclick="mostrarOferta()">
+Ver oferta especial
+</button>
+
+<p id="oferta"></p>
+
+<button onclick="cambiarColorTabla()">
+Cambiar color de tabla
+</button>
+
+    <table class="tabla-precios">
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Descripción</th>
+                <th>Precio</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ensalada de Frutas</td>
+                <td>Frutas frescas con crema especial de la casa</td>
+                <td>$5.00</td>
+            </tr>
+            <tr>
+                <td>Oblea Colombiana</td>
+                <td>Oblea con arequipe, queso y toppings</td>
+                <td>$4.50</td>
+            </tr>
+            <tr>
+                <td>Jugo Natural</td>
+                <td>Jugo de frutas tropicales 100% natural</td>
+                <td>$3.00</td>
+            </tr>
+            <tr>
+                <td>Dulces Típicos</td>
+                <td>Variedad de dulces tradicionales colombianos</td>
+                <td>$2.50</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<footer>
+    <p>© 2026 Endulzarte</p>
+</footer>
+
+</body>
+</html>
